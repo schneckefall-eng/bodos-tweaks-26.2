@@ -1,0 +1,16 @@
+{
+  "bodostweaks.title": "BoDo's Tweaks",
+  "bodostweaks.on": "AN",
+  "bodostweaks.off": "AUS",
+  "bodostweaks.option.enabled": "Drop-Schutz: %s",
+  "bodostweaks.option.show_hint": "Hinweis anzeigen: %s",
+  "bodostweaks.drop_tweaks": "Drop Tweaks ...",
+  "bodostweaks.drop_tweaks.title": "Drop Tweaks - Items zum Sperren anklicken",
+  "bodostweaks.search": "Item suchen ...",
+  "bodostweaks.only_blocked": "Nur gesperrte: %s",
+  "bodostweaks.page": "Seite %s / %s",
+  "bodostweaks.count": "Gesperrt: %s",
+  "bodostweaks.tooltip.blocked": "Gesperrt - klicken zum Freigeben",
+  "bodostweaks.tooltip.free": "Nicht gesperrt - klicken zum Sperren",
+  "bodostweaks.blocked": "%s ist geschützt - zieh es mit Linksklick aus dem Inventar."
+}

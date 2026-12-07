@@ -1,0 +1,16 @@
+{
+  "bodostweaks.title": "BoDo's Tweaks",
+  "bodostweaks.on": "ON",
+  "bodostweaks.off": "OFF",
+  "bodostweaks.option.enabled": "Drop protection: %s",
+  "bodostweaks.option.show_hint": "Show hint: %s",
+  "bodostweaks.drop_tweaks": "Drop Tweaks ...",
+  "bodostweaks.drop_tweaks.title": "Drop Tweaks - click items to protect them",
+  "bodostweaks.search": "Search items ...",
+  "bodostweaks.only_blocked": "Only protected: %s",
+  "bodostweaks.page": "Page %s / %s",
+  "bodostweaks.count": "Protected: %s",
+  "bodostweaks.tooltip.blocked": "Protected - click to release",
+  "bodostweaks.tooltip.free": "Not protected - click to protect",
+  "bodostweaks.blocked": "%s is protected - drag it out of the inventory with left click."
+}

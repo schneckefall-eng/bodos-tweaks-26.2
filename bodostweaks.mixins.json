@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "de.bodo.bodostweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LocalPlayerMixin",
+    "MultiPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

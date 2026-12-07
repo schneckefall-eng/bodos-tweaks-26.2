@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bodostweaks",
+  "version": "${version}",
+  "name": "BoDo's Tweaks",
+  "description": "Schuetzt ausgewaehlte Items vor versehentlichem Droppen mit der Drop-Taste. Einstellbar ingame ueber Mod Menu.",
+  "authors": ["BoDo"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.bodo.bodostweaks.BodosTweaksClient"],
+    "modmenu": ["de.bodo.bodostweaks.ModMenuIntegration"]
+  },
+  "mixins": ["bodostweaks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
